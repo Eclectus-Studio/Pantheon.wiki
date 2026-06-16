@@ -1,3 +1,4 @@
 ## Resource Pack Generation
--[[Item Models]]
--[[Pack.mcmeta Generation]]
+- [[Resource-Pack]]
+ -[[Item Models]]
+ -[[Pack.mcmeta Generation]]
