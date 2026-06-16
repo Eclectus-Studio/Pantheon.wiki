@@ -1,0 +1,1 @@
+This section is all about everything related to resource pack and the API and it's usage to make the pack!
