@@ -241,15 +241,15 @@ SimpleItemModels.generated(
 
 Use Simple Item Models when:
 
-✅ The item uses a single texture
+* The item uses a single texture
 
-✅ The item uses a vanilla parent
+* The item uses a vanilla parent
 
-✅ The item does not require conditional models
+* The item does not require conditional models
 
-✅ The item does not require range dispatch
+* The item does not require range dispatch
 
-✅ The item does not require custom model graph logic
+* The item does not require custom model graph logic
 
 ---
 
